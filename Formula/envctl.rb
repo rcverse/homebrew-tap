@@ -1,16 +1,16 @@
 class Envctl < Formula
-  desc "macOS secrets CLI with names-only workflows for coding agents"
+  desc "Keep API keys in your Keychain; coding agents ask by name, you type the key"
   homepage "https://github.com/rcverse/envctl"
   license "MIT"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/rcverse/envctl/releases/download/v0.5.0/envctl_0.5.0_darwin_arm64"
-    sha256 "ae057fb3572d1957a5a2c766fdde80c5fe491d16e81f733dd3523572231256d5"
+    url "https://github.com/rcverse/envctl/releases/download/v0.5.1/envctl_0.5.1_darwin_arm64"
+    sha256 "a03c75c991c3d68f1096db9c9b4d63aad62f79b9812e19f630ff61e180e4be4a"
   else
-    url "https://github.com/rcverse/envctl/releases/download/v0.5.0/envctl_0.5.0_darwin_amd64"
-    sha256 "1d2c51e5df595b3161483d5c3047aa872801d8e0112a7adc108d60f801623930"
+    url "https://github.com/rcverse/envctl/releases/download/v0.5.1/envctl_0.5.1_darwin_amd64"
+    sha256 "222ee3e2124d0a8a540cec6452db2605cd1e8539edf9df532e7beeaa1a644930"
   end
 
   def install
