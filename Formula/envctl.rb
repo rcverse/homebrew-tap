@@ -6,11 +6,11 @@ class Envctl < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/rcverse/envctl/releases/download/v0.6.0/envctl_0.6.0_darwin_arm64"
-    sha256 "1d8275e0ea14443d1c7c71acf549da02486d84d3bbebe0cff114e90e17803dac"
+    url "https://github.com/rcverse/envctl/releases/download/v0.7.0/envctl_0.7.0_darwin_arm64"
+    sha256 "bb26c62be59a3464e6c6da9b3e09344944588c5b6d5532af65a4f5049fd852e3"
   else
-    url "https://github.com/rcverse/envctl/releases/download/v0.6.0/envctl_0.6.0_darwin_amd64"
-    sha256 "a099ab8abd8ef08bbda5b5a788ff1d591ca6cb7cc9d21a0f7b0b4c808ed530e9"
+    url "https://github.com/rcverse/envctl/releases/download/v0.7.0/envctl_0.7.0_darwin_amd64"
+    sha256 "b84401d218fdfc4f38d498b0b9e5538e3f36d7b4098f959e36a3d0775cc8e2b9"
   end
 
   def install
